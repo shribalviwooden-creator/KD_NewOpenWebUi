@@ -12,7 +12,7 @@ services:
       - key: WEBUI_SECRET_KEY
         generateValue: true
       - key: CORS_ALLOW_ORIGIN
-        value: "*"
+        value: "https://*.onrender.com"
       - key: ENABLE_DB_MIGRATIONS
         value: "true"
       - key: ENV
