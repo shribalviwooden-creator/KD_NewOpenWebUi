@@ -19,3 +19,5 @@ services:
         value: "prod"
       - key: DOCKER
         value: "true"
+      - key: UVICORN_WORKERS
+        value: "1"

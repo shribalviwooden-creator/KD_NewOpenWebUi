@@ -21,7 +21,7 @@ const config = {
 		version: {
 			name: (() => {
 				try {
-					return child_process.execSync('git rev-parse HEAD').toString().trim();
+					return child_process.execSync('git rev-parse HEAD', { stdio: ['pipe', 'pipe', 'ignore'] }).toString().trim();
 				} catch {
 					// if git is not available, fallback to package.json version
 					// or current timestamp
